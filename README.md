@@ -69,11 +69,11 @@ This architecture makes JATAYU suitable for early-stage attitude control, sensor
 
 | Path | Description |
 | --- | --- |
-| [`JATAYU-S3.kicad_pro`](/home/harshith/JATAYU/JATAYU-S3.kicad_pro) | KiCad project file |
-| [`JATAYU-S3.kicad_sch`](/home/harshith/JATAYU/JATAYU-S3.kicad_sch) | Schematic source |
-| [`JATAYU-S3.kicad_pcb`](/home/harshith/JATAYU/JATAYU-S3.kicad_pcb) | PCB layout source |
-| [`GERBER FILES/`](/home/harshith/JATAYU/GERBER%20FILES) | Manufacturing Gerbers and drill files |
-| [`3D Models/`](/home/harshith/JATAYU/3D%20Models) | Exported `STL` and `GLB` board models |
+| [`JATAYU-S3.kicad_pro`](JATAYU-S3.kicad_pro) | KiCad project file |
+| [`JATAYU-S3.kicad_sch`](JATAYU-S3.kicad_sch) | Schematic source |
+| [`JATAYU-S3.kicad_pcb`](JATAYU-S3.kicad_pcb) | PCB layout source |
+| [`GERBER FILES/`](GERBER%20FILES) | Manufacturing Gerbers and drill files |
+| [`3D Models/`](3D%20Models) | Exported `STL` and `GLB` board models |
 
 ## Hardware Architecture
 
