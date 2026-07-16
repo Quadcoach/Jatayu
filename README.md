@@ -8,15 +8,15 @@ The board is intended as a compact educational and research platform for indoor 
 
 ### Top View
 
-![JATAYU PCB top view](ASSESTS\Top.png)
+![JATAYU PCB top view](ASSESTS/Top.png)
 
 ### Bottom View
 
-![JATAYU PCB bottom view](ASSESTS\Back.png)
+![JATAYU PCB bottom view](ASSESTS/Back.png)
 
 ### Front View
 
-![JATAYU PCB 3D render](ASSESTS\Front.png)
+![JATAYU PCB 3D render](ASSESTS/Front.png)
 
 ## Project Status
 
