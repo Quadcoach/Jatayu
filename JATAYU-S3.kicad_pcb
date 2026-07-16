@@ -72,9 +72,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "GERBER FILES/")
 		)
 	)
 	(net 0 "")
@@ -5807,7 +5807,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "484e8145-8e80-42fc-a08b-62c8808800a0")
+			(uuid "359f047a-33b7-4666-98ec-3f31e3db6352")
 		)
 		(pad "61" smd rect
 			(at -1.65 4.2)
@@ -5818,7 +5818,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "484e8145-8e80-42fc-a08b-62c8808800a0")
+			(uuid "e1d14005-6889-431b-9fdd-39d548c59bdf")
 		)
 		(pad "61" smd rect
 			(at 0 0.9)
@@ -5829,7 +5829,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "484e8145-8e80-42fc-a08b-62c8808800a0")
+			(uuid "9b8cc223-dc3c-4e53-9fac-49e9088881e1")
 		)
 		(pad "61" smd rect
 			(at 0 2.55)
@@ -5840,7 +5840,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "484e8145-8e80-42fc-a08b-62c8808800a0")
+			(uuid "d42865ef-267f-490e-813a-f5a27bcc32ba")
 		)
 		(pad "61" smd rect
 			(at 0 4.2)
@@ -5851,7 +5851,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "484e8145-8e80-42fc-a08b-62c8808800a0")
+			(uuid "ab054ebc-754f-4d0c-9da7-57a8291d9b70")
 		)
 		(pad "61" smd rect
 			(at 1.65 0.9)
@@ -5862,7 +5862,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "484e8145-8e80-42fc-a08b-62c8808800a0")
+			(uuid "3f814e8a-a57e-4986-ab85-2d827b8994ff")
 		)
 		(pad "61" smd rect
 			(at 1.65 2.55)
@@ -5873,7 +5873,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "484e8145-8e80-42fc-a08b-62c8808800a0")
+			(uuid "1931d0df-13a5-4ae8-8357-0e2bd88a0fa1")
 		)
 		(pad "61" smd rect
 			(at 1.65 4.2)
@@ -5884,7 +5884,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "484e8145-8e80-42fc-a08b-62c8808800a0")
+			(uuid "e8ae7246-e66f-4dc7-9f1e-6befa1799983")
 		)
 		(pad "62" smd rect
 			(at -7 -4.45)
@@ -16307,7 +16307,7 @@
 				(xy 115.852011 106.894293) (xy 115.782853 106.904237) (xy 115.731611 106.884602) (xy 115.703188 106.865611)
 				(xy 115.703172 106.865602) (xy 115.557501 106.805264) (xy 115.557491 106.805261) (xy 115.402149 106.774361)
 				(xy 115.340238 106.741976) (xy 115.33866 106.740425) (xy 114.41159 105.813355) (xy 114.411588 105.813352)
-				(xy 114.292717 105.694481) (xy 114.292709 105.694475) (xy 114.200587 105.641289) (xy 114.200586 105.641289)
+				(xy 114.292717 105.694481) (xy 114.292709 105.694475) (xy 114.179563 105.629151) (xy 114.179563 105.62915)
 				(xy 114.17956 105.62915) (xy 114.155785 105.615423) (xy 114.003057 105.574499) (xy 113.844943 105.574499)
 				(xy 113.837347 105.574499) (xy 113.837331 105.5745) (xy 112.829766 105.5745) (xy 112.762727 105.554815)
 				(xy 112.760875 105.553602) (xy 112.629185 105.465609) (xy 112.629172 105.465602) (xy 112.483501 105.405264)
