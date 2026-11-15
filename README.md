@@ -173,3 +173,5 @@ If you want this repo to look complete, these are the most useful images to add:
 ## Summary
 
 JATAYU Flight Controller v1.2 is an ESP32-S3-based brushed quadcopter controller focused on compact hardware, onboard inertial sensing, and accessible prototype development. Its main value today is as an open flight-control hardware platform for learning, testing, and iterating toward a complete micro quadcopter stack.
+
+Enjoy your day!
