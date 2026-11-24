@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.8"
     },
-    "CreationDate": "2026-11-24T14:10:03+05:30"
+    "CreationDate": "2026-11-24T15:38:13+05:30"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "JATAYU",
       "GUID": "4a415441-5955-42e6-9b69-6361645f7063",
-      "Revision": "rev?"
+      "Revision": "1.0"
     },
     "Size": {
       "X": 37.05,
@@ -44,6 +44,16 @@
       "FilePolarity": "Positive"
     },
     {
+      "Path": "JATAYU-F_Adhesive.gbr",
+      "FileFunction": "Glue,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "JATAYU-B_Adhesive.gbr",
+      "FileFunction": "Glue,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
       "Path": "JATAYU-F_Paste.gbr",
       "FileFunction": "SolderPaste,Top",
       "FilePolarity": "Positive"
@@ -54,19 +64,9 @@
       "FilePolarity": "Positive"
     },
     {
-      "Path": "JATAYU-F_Silkscreen.gbr",
-      "FileFunction": "Legend,Top",
-      "FilePolarity": "Positive"
-    },
-    {
       "Path": "JATAYU-B_Silkscreen.gbr",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
-    },
-    {
-      "Path": "JATAYU-F_Mask.gbr",
-      "FileFunction": "SolderMask,Top",
-      "FilePolarity": "Negative"
     },
     {
       "Path": "JATAYU-B_Mask.gbr",
@@ -74,18 +74,33 @@
       "FilePolarity": "Negative"
     },
     {
+      "Path": "JATAYU-User_Drawings.gbr",
+      "FileFunction": "Other,User",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "JATAYU-User_Eco1.gbr",
+      "FileFunction": "Other,User",
+      "FilePolarity": "Positive"
+    },
+    {
       "Path": "JATAYU-Edge_Cuts.gbr",
       "FileFunction": "Profile",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "JATAYU-F_Fab.gbr",
-      "FileFunction": "AssemblyDrawing,Top",
+      "Path": "JATAYU-B_Fab.gbr",
+      "FileFunction": "AssemblyDrawing,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "JATAYU-B_Fab.gbr",
-      "FileFunction": "AssemblyDrawing,Bot",
+      "Path": "JATAYU-User_1.gbr",
+      "FileFunction": "Other,User",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "JATAYU-User_3.gbr",
+      "FileFunction": "Other,User",
       "FilePolarity": "Positive"
     }
   ],
