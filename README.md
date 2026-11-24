@@ -1,6 +1,6 @@
 # JATAYU Flight Controller
 
-JATAYU Flight Controller is a prototype brushed quadcopter flight controller built around the ESP32-S3. This repository currently contains the hardware design package for the board, including the KiCad project, fabrication outputs, and 3D exports.
+JATAYU Flight Controller is a prototype brushed quadcopter flight controller built around the ESP32-C3. This repository currently contains the hardware design package for the board, including the KiCad project, fabrication outputs, and 3D exports.
 
 The board is intended as a compact educational and research platform for indoor micro quadcopters, control algorithm development, and open hardware experimentation. Firmware and hardware validation are still in progress.
 
@@ -8,24 +8,29 @@ The board is intended as a compact educational and research platform for indoor 
 
 ### Top View
 
-![JATAYU PCB top view](ASSESTS/Top.png)
+![JATAYU PCB top view](Assets/v1.2/Top.png)
 
 ### Bottom View
 
-![JATAYU PCB bottom view](ASSESTS/Back.png)
+![JATAYU PCB bottom view](Assets/v1.2/Back.png)
 
 ### Front View
 
-![JATAYU PCB 3D render](ASSESTS/Front.png)
+![JATAYU PCB 3D render](Assets/v1.2/Front.png)
+
+### KiCad PCB 
+
+![JATAYU KICAD PCB](Assets/v1.3/PCB_KiCad.png)
+
 
 ## Project Status
 
 - Category: Brushed Quadcopter Flight Controller
-- Revision: v1.2
+- Revision: v1.3
 - Status: Prototype design and hardware validation
-- Design tool: KiCad 9
+- Design tool: KiCad 10
 - PCB stack-up: 2-layer FR-4
-- Approximate board size: 33 mm x 31.3 mm
+- Approximate board size: 31 mm x 31 mm
 
 ## What This Flight Controller Does
 
@@ -34,7 +39,7 @@ A flight controller is the onboard computer that stabilizes a quadcopter. It rea
 On JATAYU, that flow is:
 
 1. The `MPU6050` measures angular rate and acceleration.
-2. The `ESP32-S3` processes that data and runs the control loop.
+2. The `ESP32-C3` processes that data and runs the control loop.
 3. The `VL53L0X` can provide short-range altitude or ground-distance data.
 4. Four `SI2300` MOSFET stages switch the brushed DC motors using PWM.
 5. The battery powers the motors directly, while the onboard regulator supplies `3.3 V` logic power.
@@ -45,7 +50,7 @@ This architecture makes JATAYU suitable for early-stage attitude control, sensor
 
 | Subsystem | Part | Role |
 | --- | --- | --- |
-| Microcontroller | ESP32-S3-MINI-1 | Main processor, wireless connectivity, firmware execution |
+| Microcontroller | ESP32-C3-WROOM-02 | Main processor, wireless connectivity, firmware execution |
 | IMU | MPU6050 | 3-axis accelerometer and 3-axis gyroscope for motion sensing |
 | Distance sensor | VL53L0X | Time-of-Flight ranging for altitude or proximity support |
 | Motor stage | 4 x SI2300 N-MOSFETs | Low-side switching for four brushed motors |
@@ -57,7 +62,8 @@ This architecture makes JATAYU suitable for early-stage attitude control, sensor
 ## Key Features
 
 - Compact lightweight PCB intended for micro brushed quadcopters
-- ESP32-S3-based processing with integrated Wi-Fi and Bluetooth
+- ESP32-C3-based processing with integrated Wi-Fi and Bluetooth
+- Battery voltage monitoring and auto shutdown on low battery.
 - Onboard IMU for attitude estimation and stabilization work
 - ToF sensor support for altitude or ground-distance experiments
 - Integrated four-channel brushed motor driver stage
@@ -69,17 +75,17 @@ This architecture makes JATAYU suitable for early-stage attitude control, sensor
 
 | Path | Description |
 | --- | --- |
-| [`JATAYU-S3.kicad_pro`](JATAYU-S3.kicad_pro) | KiCad project file |
-| [`JATAYU-S3.kicad_sch`](JATAYU-S3.kicad_sch) | Schematic source |
-| [`JATAYU-S3.kicad_pcb`](JATAYU-S3.kicad_pcb) | PCB layout source |
-| [`GERBER FILES/`](GERBER%20FILES) | Manufacturing Gerbers and drill files |
+| [`JATAYU.kicad_pro`](JATAYU.kicad_pro) | KiCad project file |
+| [`JATAYU.kicad_sch`](JATAYU.kicad_sch) | Schematic source |
+| [`JATAYU.kicad_pcb`](JATAYU.kicad_pcb) | PCB layout source |
+| [`Gerber Files/`](Gerber%20Files) | Manufacturing Gerbers and drill files |
 | [`3D Models/`](3D%20Models) | Exported `STL` and `GLB` board models |
 
 ## Hardware Architecture
 
 ### 1. Processing Core
 
-The `ESP32-S3` acts as the main flight computer. It is responsible for sensor reads, estimator updates, motor PWM generation, and any future telemetry, tuning, or configuration interfaces.
+The `ESP32` acts as the main flight computer. It is responsible for sensor reads, estimator updates, motor PWM generation, and any future telemetry, tuning, or configuration interfaces.
 
 ### 2. Sensing
 
@@ -96,7 +102,7 @@ Each brushed motor channel is switched through an `SI2300` MOSFET. This is a pra
 
 ### 4. Power Path
 
-The board is designed for a single-cell Li-Po battery. Motor current is drawn from the battery rail, while the logic domain is regulated down to `3.3 V` for the ESP32-S3 and sensors.
+The board is designed for a single-cell Li-Po battery. Motor current is drawn from the battery rail, while the logic domain is regulated down to `3.3 V` for the ESP32-C3 and sensors.
 
 ### 5. USB and Bring-Up
 
@@ -129,10 +135,10 @@ The board is designed for a single-cell Li-Po battery. Motor current is drawn fr
 
 ## Opening the Design
 
-1. Install `KiCad 9`.
-2. Open [`JATAYU-S3.kicad_pro`](/home/harshith/JATAYU/JATAYU-S3.kicad_pro).
+1. Install `KiCad`.
+2. Open [`JATAYU.kicad_pro`](/JATAYU.kicad_pro).
 3. Use the schematic and PCB editors to inspect the design.
-4. Use the files in [`GERBER FILES/`](/home/harshith/JATAYU/GERBER%20FILES) only if you are ready to manufacture the current prototype revision.
+4. Use the files in [`Gerber Files/`](/Gerber%20Files/) only if you are ready to manufacture the current prototype revision.
 
 ## Bring-Up Notes
 
@@ -156,22 +162,11 @@ The board is designed for a single-cell Li-Po battery. Motor current is drawn fr
 ## Assets Included
 
 - Fabrication outputs: Gerbers and drill files
-- 3D exports: `JATAYU-S3.stl` and `JATAYU-S3.glb`
+- 3D exports: `JATAYU.stl` and `JATAYU.glb`
 - Native KiCad design sources for schematic and PCB
-
-## Suggested Image Set
-
-If you want this repo to look complete, these are the most useful images to add:
-
-- Top copper or assembled top-side board render
-- Bottom-side PCB render
-- 3D angled board render
-- Schematic overview screenshot
-- Manufactured prototype photo
-- Bench bring-up or validation photo
 
 ## Summary
 
-JATAYU Flight Controller v1.2 is an ESP32-S3-based brushed quadcopter controller focused on compact hardware, onboard inertial sensing, and accessible prototype development. Its main value today is as an open flight-control hardware platform for learning, testing, and iterating toward a complete micro quadcopter stack.
+JATAYU Flight Controller v1.3 is an ESP32-C3-based brushed quadcopter controller focused on compact hardware, onboard inertial sensing, and accessible prototype development. Its main value today is as an open flight-control hardware platform for learning, testing, and iterating toward a complete micro quadcopter stack.
 
 Enjoy your day!
