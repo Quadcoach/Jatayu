@@ -5982,7 +5982,7 @@
 			(uuid "ebc7a54d-7772-4bbe-a819-151a31aecf4c")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR023")
 					(unit 1)
@@ -6062,7 +6062,7 @@
 			(uuid "f53b7a0c-295e-48f4-8853-35d91b883579")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "Battery1")
 					(unit 1)
@@ -6142,7 +6142,7 @@
 			(uuid "9f71121d-ef42-4fda-8082-ec3363a48efe")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R2")
 					(unit 1)
@@ -6221,7 +6221,7 @@
 			(uuid "0ea8bcea-659b-495b-ad86-40b84380912d")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR04")
 					(unit 1)
@@ -6299,7 +6299,7 @@
 			(uuid "a1812311-f4be-4039-8817-468fa9de0378")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR016")
 					(unit 1)
@@ -6382,7 +6382,7 @@
 			(uuid "c28fcbb7-9be6-4ab8-a532-ceea606bf63f")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "C7")
 					(unit 1)
@@ -6461,7 +6461,7 @@
 			(uuid "fc4ac79e-29aa-4894-94cf-4468254f20b3")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R8")
 					(unit 1)
@@ -6539,7 +6539,7 @@
 			(uuid "5c67fcf9-47d2-4776-8fdf-da0d921613f3")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR032")
 					(unit 1)
@@ -6650,7 +6650,7 @@
 			(uuid "ca0fd926-3d79-4106-9cd0-889baf18db5b")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "U3")
 					(unit 1)
@@ -6729,7 +6729,7 @@
 			(uuid "5619f666-1d58-4bf3-8f65-b5601a304027")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R14")
 					(unit 1)
@@ -6808,7 +6808,7 @@
 			(uuid "eb6379b5-c7bd-48ec-a44b-016cc336ac2b")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R9")
 					(unit 1)
@@ -6887,7 +6887,7 @@
 			(uuid "7c67d8be-2611-4eb6-97e1-5f4116e65850")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR028")
 					(unit 1)
@@ -6989,7 +6989,7 @@
 			(uuid "5084298c-62a9-4b95-ae10-f40e5cbd7018")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "D4")
 					(unit 1)
@@ -7071,7 +7071,7 @@
 			(uuid "56d41464-4a8f-474f-8083-03d19deae68e")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R6")
 					(unit 1)
@@ -7153,7 +7153,7 @@
 			(uuid "4b4a248d-471e-45b0-a949-1af4eb5bd680")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "M3")
 					(unit 1)
@@ -7231,7 +7231,7 @@
 			(uuid "07255965-02d8-4e91-b1ef-2d151fbb8f31")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR09")
 					(unit 1)
@@ -7313,7 +7313,7 @@
 			(uuid "fc0d7639-f678-4d55-a4b1-bd92d9c09a88")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R7")
 					(unit 1)
@@ -7392,7 +7392,7 @@
 			(uuid "7ac282b7-603e-4688-a0d1-4fbd2925df49")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR039")
 					(unit 1)
@@ -7477,7 +7477,7 @@
 			(uuid "809209e3-8975-4877-912c-06a6db7c3604")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "Q2")
 					(unit 1)
@@ -7527,7 +7527,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://robu.in/product/ac0603fr-0710kl-yageo-res-thick-film-0603-10k-ohm-1-0-1w1-10w-%c2%b1100ppm-c-pad-smd-t-r-automotive-aec-q200/"
 			(at 69.85 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7556,7 +7556,7 @@
 			(uuid "3e298e1c-4769-48bf-907c-f4316c02e509")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R17")
 					(unit 1)
@@ -7634,7 +7634,7 @@
 			(uuid "049f92dd-8ad7-4488-a84d-d24a921c582d")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR030")
 					(unit 1)
@@ -7712,7 +7712,7 @@
 			(uuid "07236adc-8c37-4706-addf-5a08e4fe4ceb")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR024")
 					(unit 1)
@@ -7791,7 +7791,7 @@
 			(uuid "2ff438f9-a48c-427d-a234-fa8a9ae6863f")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R13")
 					(unit 1)
@@ -7869,7 +7869,7 @@
 			(uuid "20c36bae-0583-4244-bbef-60032dd87ad2")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR012")
 					(unit 1)
@@ -7922,7 +7922,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-c3-wroom-02_datasheet_en.pdf"
+		(property "Datasheet" "https://robu.in/product/espressif-esp32-c3-wroom-02-n4-module/"
 			(at 44.45 60.325 0)
 			(hide yes)
 			(show_name no)
@@ -8002,7 +8002,7 @@
 			(uuid "409111f6-4e39-4200-9e95-1ce5d55fb56c")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "U2")
 					(unit 1)
@@ -8052,7 +8052,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://robu.in/product/100nf-0603-surface-mount-multilayer-ceramic-capacitor-pack-of-40/"
 			(at 121.92 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -8081,7 +8081,7 @@
 			(uuid "517775bf-f559-412c-a824-6fd156ecff06")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "C8")
 					(unit 1)
@@ -8228,7 +8228,7 @@
 			(uuid "9b31f0ba-d4b4-42b3-a519-0f93fa75e633")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "U1")
 					(unit 1)
@@ -8307,7 +8307,7 @@
 			(uuid "32e24587-c97e-4c65-9e46-8fcb0d3635ed")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR040")
 					(unit 1)
@@ -8386,7 +8386,7 @@
 			(uuid "9cd05ea3-c807-4773-a24a-1345179bedb6")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR037")
 					(unit 1)
@@ -8464,7 +8464,7 @@
 			(uuid "18c917a3-a32b-4c96-9e5e-a669067040d3")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR034")
 					(unit 1)
@@ -8543,7 +8543,7 @@
 			(uuid "4f8a57d9-b1ce-4b95-93ea-cc4da7db04ba")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R15")
 					(unit 1)
@@ -8625,7 +8625,7 @@
 			(uuid "6e5cc29a-7652-4654-ab15-dbb80f68933d")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "U4")
 					(unit 1)
@@ -8704,7 +8704,7 @@
 			(uuid "88e30a70-1521-4eae-bca9-b5f615a4bd52")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR036")
 					(unit 1)
@@ -8786,7 +8786,7 @@
 			(uuid "7db646de-7575-4f12-b43f-25c3b7390a43")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R5")
 					(unit 1)
@@ -8866,7 +8866,7 @@
 			(uuid "b328df23-078e-4a88-a0c1-b5a5d9f11c6b")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R1")
 					(unit 1)
@@ -8945,7 +8945,7 @@
 			(uuid "fae1327c-ab62-4da9-9999-f3cefc8321df")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR05")
 					(unit 1)
@@ -9022,7 +9022,7 @@
 			(uuid "c413b93d-09c3-4270-8ffd-7002b7466558")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR031")
 					(unit 1)
@@ -9100,7 +9100,7 @@
 			(uuid "4b2de7d2-9896-4ec3-a2fa-beba0fc6498e")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR018")
 					(unit 1)
@@ -9182,7 +9182,7 @@
 			(uuid "45de1366-633f-4a45-a4f5-d50646a77fb2")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R4")
 					(unit 1)
@@ -9260,7 +9260,7 @@
 			(uuid "daa00d90-acac-478b-bc7a-faa64afb7f1c")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR021")
 					(unit 1)
@@ -9339,7 +9339,7 @@
 			(uuid "b5d0844c-e1e7-4c3c-8744-d08158c51b4b")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR042")
 					(unit 1)
@@ -9457,7 +9457,7 @@
 			(uuid "ac56bbd6-eea0-445c-9de7-4a5eaa60a92e")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "J1")
 					(unit 1)
@@ -9537,7 +9537,7 @@
 			(uuid "a13b14b8-d797-4304-bef2-d4d0116909d5")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "C3")
 					(unit 1)
@@ -9615,7 +9615,7 @@
 			(uuid "a9172069-8c17-401e-be08-050b1310805a")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR017")
 					(unit 1)
@@ -9694,7 +9694,7 @@
 			(uuid "92943dc3-5b85-4fab-9231-2d9e9a75820d")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R3")
 					(unit 1)
@@ -9779,7 +9779,7 @@
 			(uuid "d37e6f66-3c45-4952-8c8f-dc3c219814ec")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "Q3")
 					(unit 1)
@@ -9859,7 +9859,7 @@
 			(uuid "3ad7be97-f313-4255-8af2-dcec753faebe")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "C2")
 					(unit 1)
@@ -9938,7 +9938,7 @@
 			(uuid "35d6ea4b-506b-4160-9116-ba7b31640961")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR035")
 					(unit 1)
@@ -10016,7 +10016,7 @@
 			(uuid "75ceb06e-e74c-4ae9-b698-2df6e7492cad")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR026")
 					(unit 1)
@@ -10094,7 +10094,7 @@
 			(uuid "f899c93e-0971-42e8-a00c-aac549500b6f")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR019")
 					(unit 1)
@@ -10172,7 +10172,7 @@
 			(uuid "505b8a65-a640-498f-a546-ae99ebb05bca")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR020")
 					(unit 1)
@@ -10250,7 +10250,7 @@
 			(uuid "3077537f-5721-4daa-821a-63bc16082d1d")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR022")
 					(unit 1)
@@ -10327,7 +10327,7 @@
 			(uuid "980033dc-300a-4a74-aadf-457dbef2e5e4")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR011")
 					(unit 1)
@@ -10429,7 +10429,7 @@
 			(uuid "ecebbbc8-046f-42b5-a05e-242bef3310b4")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "D1")
 					(unit 1)
@@ -10509,7 +10509,7 @@
 			(uuid "d671dbf1-380a-4158-a1a8-0370f7ebc4bb")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "C1")
 					(unit 1)
@@ -10611,7 +10611,7 @@
 			(uuid "79461c81-3176-4c10-97f7-4ef6d0aca32c")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "D3")
 					(unit 1)
@@ -10690,7 +10690,7 @@
 			(uuid "372592f8-b38d-4321-84fa-2ba93db70b2e")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR06")
 					(unit 1)
@@ -10792,7 +10792,7 @@
 			(uuid "ee547e05-7612-458b-8e7c-b9335ea460f4")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "D2")
 					(unit 1)
@@ -10842,7 +10842,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://robu.in/product/ac0603fr-0710kl-yageo-res-thick-film-0603-10k-ohm-1-0-1w1-10w-%c2%b1100ppm-c-pad-smd-t-r-automotive-aec-q200/"
 			(at 69.85 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -10871,7 +10871,7 @@
 			(uuid "c1f66c71-cfcf-4e7f-a8fa-c0961b0803ed")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R16")
 					(unit 1)
@@ -10956,7 +10956,7 @@
 			(uuid "0433916e-b990-4083-9254-732fc5f261dc")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "Q1")
 					(unit 1)
@@ -11034,7 +11034,7 @@
 			(uuid "7767fb7c-71dd-4bb2-80b2-5a50ebf30e87")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR08")
 					(unit 1)
@@ -11112,7 +11112,7 @@
 			(uuid "2954e91f-93ce-430d-9acc-1ee297f515f4")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR015")
 					(unit 1)
@@ -11191,7 +11191,7 @@
 			(uuid "54fd4cf6-ac0b-4a85-af3e-005d04fe0fef")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R10")
 					(unit 1)
@@ -11270,7 +11270,7 @@
 			(uuid "4a7441ae-ef36-4577-924e-e196e1f71d73")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR029")
 					(unit 1)
@@ -11347,7 +11347,7 @@
 			(uuid "08048f7f-07f8-4751-85ca-a57ea08c1953")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR027")
 					(unit 1)
@@ -11397,7 +11397,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://robu.in/product/100k-ohm-1-4w-0603-surface-mount-chip-resistor-pack-of-100/"
 			(at 111.76 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11426,7 +11426,7 @@
 			(uuid "4c5aafb2-e182-49f9-a77f-a3e57f08208f")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R18")
 					(unit 1)
@@ -11504,7 +11504,7 @@
 			(uuid "fd41186b-03ba-4b6b-89ed-17d8a29f3da6")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR025")
 					(unit 1)
@@ -11582,7 +11582,7 @@
 			(uuid "4095e345-5aa8-499f-9971-68cbbe5c7537")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR01")
 					(unit 1)
@@ -11664,7 +11664,7 @@
 			(uuid "ba3c67b8-e376-45bf-a212-d6991c07292c")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "M1")
 					(unit 1)
@@ -11741,7 +11741,7 @@
 			(uuid "891f92a1-5b61-4149-bd94-0feb659bbb6f")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR013")
 					(unit 1)
@@ -11821,7 +11821,7 @@
 			(uuid "ee2ae38b-45b4-47fb-a2a5-4bf11525f70f")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "SW2")
 					(unit 1)
@@ -11900,7 +11900,7 @@
 			(uuid "292c7ae5-1e90-42de-a0ff-f4ce8cc418b7")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR010")
 					(unit 1)
@@ -11977,7 +11977,7 @@
 			(uuid "ad1c4591-1484-49bd-9b5c-35c86df2eb72")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR033")
 					(unit 1)
@@ -12057,7 +12057,7 @@
 			(uuid "d20d7e1a-96ff-4090-9f80-bd397bb79900")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R12")
 					(unit 1)
@@ -12142,7 +12142,7 @@
 			(uuid "4165baaf-83c9-4556-a4c6-8bed128aa9a7")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "Q4")
 					(unit 1)
@@ -12221,7 +12221,7 @@
 			(uuid "2db4ebf4-7227-4f06-8c5b-1cdc3aa391db")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR041")
 					(unit 1)
@@ -12301,7 +12301,7 @@
 			(uuid "867a85eb-b5fa-4012-9f3b-1e6ad8143df8")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "SW1")
 					(unit 1)
@@ -12383,7 +12383,7 @@
 			(uuid "93cd75f2-c96b-4e53-8ea2-887dcadb71bd")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "C5")
 					(unit 1)
@@ -12463,7 +12463,7 @@
 			(uuid "0d32bb62-e320-40d3-8766-decfb25e3ef4")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R11")
 					(unit 1)
@@ -12545,7 +12545,7 @@
 			(uuid "affc1359-f150-455d-b100-000aee383e35")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "C4")
 					(unit 1)
@@ -12624,7 +12624,7 @@
 			(uuid "5450ab77-04b5-4187-bac6-959b5f92f43a")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "C6")
 					(unit 1)
@@ -12674,7 +12674,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://robu.in/product/100k-ohm-1-4w-0603-surface-mount-chip-resistor-pack-of-100/"
 			(at 121.92 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -12703,7 +12703,7 @@
 			(uuid "68c39639-c8d8-4d85-9e16-5919c9c97f01")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "R19")
 					(unit 1)
@@ -12782,7 +12782,7 @@
 			(uuid "6a1208e8-a448-4d83-bb1d-014b4f08dc25")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR02")
 					(unit 1)
@@ -12859,7 +12859,7 @@
 			(uuid "e8ac91cd-1673-47bd-98a1-b637db0ef7ce")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR07")
 					(unit 1)
@@ -12938,7 +12938,7 @@
 			(uuid "514edcea-f023-4391-a1b3-2b7d2b92e63a")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR03")
 					(unit 1)
@@ -13020,7 +13020,7 @@
 			(uuid "85ad1097-73a0-413d-86cd-c7a5439a0413")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "M2")
 					(unit 1)
@@ -13102,7 +13102,7 @@
 			(uuid "886a124b-9028-477a-808c-36ba7bc9ec33")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "M4")
 					(unit 1)
@@ -13181,7 +13181,7 @@
 			(uuid "a226ab10-8047-403e-b2a5-b090101778d0")
 		)
 		(instances
-			(project "JATAYU-S3"
+			(project "JATAYU"
 				(path "/f414e60a-4848-4c32-99a9-c406dfb2cfc2"
 					(reference "#PWR014")
 					(unit 1)
